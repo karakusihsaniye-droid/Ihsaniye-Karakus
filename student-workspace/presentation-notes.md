@@ -4,14 +4,14 @@
 
 ## Slide-by-Slide Notes
 
-### Slide 1: Title / Introduction (~30 seconds)Executive Message: Value Depends on Trusted Data
+### Slide 1: Executive Message: Value Depends on Trusted Data
 - [Hello everyone. Today I will present my executive briefing on AI-augmented analytics for an OpenBlue-related chilled water plant context.
 The main message of this presentation is simple: AI can accelerate analysis, but the value of AI depends on trusted data. In my earlier data exploration assignment, I worked with a chilled water plant dataset and used AI to help identify patterns, possible KPIs, and data quality issues. The AI was useful, but it was not enough by itself.
 For a company like Johnson Controls, this matters because OpenBlue and smart building services depend on operational data. If the data is incomplete, poorly labeled, or missing context, then AI-generated insights may sound confident but still be unreliable.
 So the key point is not that AI is bad. The key point is that AI needs clean, contextualized, and validated data. Human review is still necessary before using AI insights for executive decisions.
 ]
 
-### Slide 2: Business Problem (~1.5 minutes)— JCI and OpenBlue: The Business Context
+### Slide 2: Executive Message: Value Depends on Trusted Data
 - [To understand why this matters, we need to connect the dataset analysis to Johnson Controls’ business context.
 The JCI case study describes the company’s shift from a traditional building technology and equipment company toward digital, sustainability-focused smart building services. OpenBlue is central to this transformation. It uses AI and machine learning to support continuous performance benchmarking, building optimization, digital twins, predictive maintenance, and smarter building operations.
 This is not only a technical change. It is also a business model change. JCI is moving toward outcome-based and “as-a-service” models, where customers increasingly care about measurable outcomes such as energy performance, operational efficiency, sustainability, and building health.
